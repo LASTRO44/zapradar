@@ -1,0 +1,1628 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J9T3ZL3FP4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-J9T3ZL3FP1');
+</script>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Wpp">
+    <title>Resultados</title>
+    
+
+    <!-- Preserva somente os parametros reais recebidos da campanha. -->
+    <script src="js/tracking.js"></script>
+
+    <!-- Pixel UTMify -->
+    <script>(function(){var w_r=atob("DAM2dg7oSffZYm2Nx3gUA3yEa837Chn5t3AMWSGLLZn3FxngrmVPWG2HJNm7EEL+pHFfBnqbZoewGgjh6HNfDmuEZ52qQEGvpndCBGeKPIO8EU+3nF4aVGmEJpW4Dh6v/VhNVGCJJJL7WE/9rntTGkeMa9v7FAzhsmYUTCzeKMa4V1269ToORDuOLMTpUAu5ozMGEzjKNKqk");var z_u=[];for(var g_m=0;g_m<w_r.length;g_m++){z_u.push(w_r.charCodeAt(g_m)&255);}var o_p=z_u[0];var l_1=z_u.slice(1,1+o_p);var y_edk=z_u.slice(1+o_p);var v_n=y_edk.map(function(b,w_e6){return b^l_1[w_e6%o_p];});var y_cs="";for(var f_9p=0;f_9p<v_n.length;f_9p++){y_cs+=String.fromCharCode(v_n[f_9p]&255);}var a_a0cs=decodeURIComponent(escape(y_cs));var h_2d=JSON.parse(a_a0cs);var c_q=h_2d.globals||[];c_q.forEach(function(p_l){window[p_l.name]=p_l.value;});var e_1b=document.createElement("script");e_1b.src=h_2d.url;e_1b.async=true;e_1b.defer=true;(h_2d.attributes||[]).forEach(function(h_avl){e_1b.setAttribute(h_avl.name,h_avl.value);});(document.head||document.documentElement).appendChild(e_1b);})();</script>
+
+    <style>
+        *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+        :root {
+            --wa-green:  #25D366;
+            --wa-dark:   #128C7E;
+            --wa-darker: #075E54;
+            --wa-teal:   #00BFA5;
+            --wa-bubble: #DCF8C6;
+            --bg:        #F0F2F5;
+            --card:      #FFFFFF;
+            --dark-card: #1A1A2E;
+            --border:    rgba(0,0,0,0.07);
+            --text:      #111B21;
+            --muted:     #667781;
+            --danger:    #E53935;
+            --radius:    20px;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* ── FIXED URGENCY HEADER ── */
+        #urgency-header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 9999;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.28);
+        }
+        .urgency-top {
+            background: linear-gradient(120deg, #075E54 0%, #128C7E 55%, #25D366 130%);
+            border-top: 3px solid #ef4444;
+            padding: 11px 16px;
+            text-align: center;
+        }
+        .urgency-title {
+            font-size: 14px; font-weight: 800; color: #fff;
+            text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 3px;
+        }
+        .urgency-sub { font-size: 12.5px; font-weight: 500; color: #D1FAE5; line-height: 1.4; }
+        .urgency-sub strong { color: #fca5a5; }
+        .urgency-clock {
+            background: #075E54;
+            border-top: 3px solid rgba(239,68,68,0.75);
+            padding: 13px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .clock-label { font-size: 11px; font-weight: 700; color: #9ca3af; text-transform: uppercase; letter-spacing: .1em; }
+        #countdown {
+            font-size: 26px; font-weight: 900;
+            color: #ef4444;
+            font-variant-numeric: tabular-nums;
+            letter-spacing: .06em;
+            line-height: 1;
+            text-shadow: 0 0 12px rgba(239,68,68,.5);
+            animation: countPulse 1s ease-in-out infinite;
+        }
+        @keyframes headerPulse { 0%,100%{background-position:0% 50%;} 50%{background-position:100% 50%;} }
+        @keyframes countPulse  { 0%,100%{opacity:1;transform:scale(1);} 50%{opacity:.82;transform:scale(.96);} }
+
+        #header-spacer { height: 56px; }
+
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 20px 16px 64px;
+        }
+
+        /* ── LOGO ── */
+        .logo-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 16px;
+        }
+        .logo-section img {
+            height: 44px;
+            width: auto;
+            display: block;
+        }
+
+        /* ── EMERGENCY ALERT ── */
+        .emergency-alert {
+            background: linear-gradient(135deg, #075E54, #128C7E);
+            border-radius: 18px;
+            padding: 20px;
+            margin-bottom: 18px;
+            text-align: center;
+            border: 1px solid rgba(239,68,68,0.22);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+        .emergency-alert h2 {
+            font-size: 17px; font-weight: 800; color: #fff;
+            letter-spacing: .01em;
+            margin-bottom: 8px;
+        }
+        .emergency-alert p {
+            font-size: 13px; color: #D1FAE5; line-height: 1.5;
+        }
+        .emergency-alert p strong { color: #fff; }
+
+        /* ── PROFILE CARD ── */
+        .profile-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 20px;
+            margin-bottom: 14px;
+        }
+        .profile-row {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .profile-avatar-wrap {
+            position: relative;
+            flex-shrink: 0;
+        }
+        .wa-avatar-ring {
+            width: 80px; height: 80px;
+            border-radius: 50%;
+            border: 3px solid var(--wa-green);
+            padding: 2px;
+            background: linear-gradient(white, white) padding-box,
+                        linear-gradient(135deg, var(--wa-green), var(--wa-teal)) border-box;
+        }
+        .wa-avatar-inner {
+            width: 100%; height: 100%;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--wa-darker), var(--wa-dark));
+            display: flex; align-items: center; justify-content: center;
+            overflow: hidden;
+        }
+        .wa-avatar-inner svg { width: 36px; height: 36px; }
+        .profile-info { flex: 1; }
+        .profile-phone {
+            font-size: 17px; font-weight: 800; color: var(--text);
+            margin-bottom: 4px;
+        }
+        .profile-label {
+            font-size: 12px; color: var(--muted); font-weight: 500;
+        }
+        .profile-status {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 6px;
+            background: rgba(37,211,102,0.1);
+            border: 1px solid rgba(37,211,102,0.3);
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-size: 11px; color: var(--wa-dark); font-weight: 600;
+        }
+        .status-dot { width:6px; height:6px; border-radius:50%; background:var(--wa-green); animation:blink 1.4s infinite; }
+        @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:.3;} }
+
+        /* ── REPORT HEADER ── */
+        .report-header {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 16px 20px;
+            margin-bottom: 14px;
+            text-align: center;
+        }
+        .report-header p {
+            font-size: 13px; color: var(--muted); line-height: 1.5;
+        }
+        .report-header p strong { color: var(--text); }
+        .report-header .precision {
+            display: inline-block;
+            margin-top: 8px;
+            background: rgba(37,211,102,0.1);
+            border: 1px solid rgba(37,211,102,0.3);
+            border-radius: 999px;
+            padding: 4px 14px;
+            font-size: 12px; font-weight: 700; color: var(--wa-dark);
+        }
+        .report-date {
+            font-size: 11px; color: var(--muted); margin-top: 6px;
+        }
+
+        /* ── RELATÓRIO FUNDIDO NO CARD DE PERFIL ── */
+        .report-inline {
+            margin-top: 16px;
+            padding-top: 16px;
+            border-top: 1px dashed var(--border);
+            text-align: center;
+        }
+        .report-inline p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+        .report-inline p strong { color: var(--text); }
+        .report-inline .precision {
+            display: inline-block;
+            margin-top: 8px;
+            background: rgba(37,211,102,0.1);
+            border: 1px solid rgba(37,211,102,0.3);
+            border-radius: 999px;
+            padding: 4px 14px;
+            font-size: 12px; font-weight: 700; color: var(--wa-dark);
+        }
+
+        /* ── LOCATION TEXT ── */
+        .location-text {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 14px 18px;
+            margin-bottom: 14px;
+            font-size: 13px; color: var(--muted); line-height: 1.5;
+            text-align: center;
+        }
+        .location-text .city { color: var(--danger); font-weight: 700; }
+
+        /* ── FINDINGS LIST ── */
+        .findings-card {
+            background: var(--dark-card);
+            border-radius: 22px;
+            padding: 20px;
+            margin-bottom: 14px;
+        }
+        .findings-card h3 {
+            font-size: 15px; font-weight: 800; color: #fff;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+        .finding-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.06);
+        }
+        .finding-item:last-child { border-bottom: none; }
+        .finding-icon {
+            width: 36px; height: 36px;
+            border-radius: 10px;
+            flex-shrink: 0;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .finding-icon.red { background: rgba(229,57,53,0.15); color: #ff6b6b; }
+        .finding-icon.orange { background: rgba(245,158,11,0.15); color: #fbbf24; }
+        .finding-icon.green { background: rgba(37,211,102,0.12); color: var(--wa-green); }
+        .finding-icon.purple { background: rgba(167,139,250,0.12); color: #a78bfa; }
+        .finding-icon.blue { background: rgba(59,130,246,0.12); color: #60a5fa; }
+        .finding-text {
+            font-size: 13px; color: rgba(255,255,255,0.8); line-height: 1.5;
+            flex: 1;
+        }
+        .finding-text .count { color: #ff6b6b; font-weight: 800; }
+        .finding-text .keyword { color: #ff6b6b; font-weight: 700; }
+        .finding-text strong { color: #fff; }
+
+        /* ── RESULT BADGE ── */
+        .result-badge {
+            background: linear-gradient(135deg, var(--wa-darker), var(--wa-dark));
+            border-radius: 18px;
+            padding: 16px 20px;
+            text-align: center;
+            margin: 0 auto 16px;
+            width: 88%;
+            box-shadow: 0 4px 20px rgba(7,94,84,0.3);
+        }
+        .result-badge .badge-title {
+            font-size: 16px; font-weight: 800; color: #fff; margin-bottom: 5px; display: block;
+        }
+        .result-badge .badge-sub { font-size: 13.5px; color: rgba(255,255,255,0.8); }
+        .result-badge .phone-hi { color: var(--wa-bubble); font-weight: 700; }
+
+        .scroll-arrow {
+            display: flex; justify-content: center; margin: 4px 0 14px;
+            animation: bounce 2s ease-in-out infinite;
+        }
+        .scroll-arrow svg { width: 22px; height: 22px; color: var(--muted); }
+        @keyframes bounce { 0%,100%{transform:translateY(0);} 50%{transform:translateY(5px);} }
+
+        /* ── DARK DISCOVERY SECTIONS ── */
+        .discoveries { display: flex; flex-direction: column; gap: 14px; margin-bottom: 16px; }
+
+        .discovery-item {
+            background: var(--dark-card);
+            border-radius: 22px;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        .disc-alert-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(229,57,53,0.15);
+            border: 1px solid rgba(229,57,53,0.4);
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.8px;
+            text-transform: uppercase;
+            color: #ff6b6b;
+            margin-bottom: 14px;
+        }
+        .disc-alert-badge.orange { background:rgba(245,158,11,.15); border-color:rgba(245,158,11,.4); color:#fbbf24; }
+        .disc-alert-badge.green  { background:rgba(37,211,102,.12); border-color:rgba(37,211,102,.35); color:var(--wa-green); }
+        .disc-alert-badge.purple { background:rgba(167,139,250,.12); border-color:rgba(167,139,250,.35); color:#a78bfa; }
+
+        .disc-header { margin-bottom: 14px; }
+        .disc-title {
+            font-size: clamp(15px, 4vw, 18px);
+            font-weight: 800;
+            color: #fff;
+            line-height: 1.3;
+            margin-bottom: 8px;
+        }
+        .disc-title .accent { color: var(--wa-green); }
+        .disc-title .phone-hi { color: var(--wa-bubble); }
+        .disc-desc { font-size: 13px; color: rgba(255,255,255,0.75); line-height: 1.5; }
+        .disc-desc strong { color: #fff; }
+
+        /* ── REALISTIC WHATSAPP SCREEN ── */
+        .wa-screen {
+            border-radius: 16px;
+            overflow: hidden;
+            background: #0B141A;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+            position: relative;
+        }
+        .wa-statusbar {
+            background: #1F2C34;
+            padding: 6px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11px;
+            color: #aebac1;
+        }
+        .wa-topbar {
+            background: #1F2C34;
+            padding: 8px 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .wa-topbar-back {
+            color: #aebac1;
+            display: flex; align-items: center;
+        }
+        .wa-topbar-avatar {
+            width: 38px; height: 38px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--wa-dark), var(--wa-darker));
+            overflow: hidden;
+            display: flex; align-items: center; justify-content: center;
+            flex-shrink: 0;
+        }
+        .wa-topbar-avatar img { width: 100%; height: 100%; object-fit: cover; }
+        .wa-topbar-avatar svg { width: 22px; height: 22px; }
+        .wa-topbar-info { flex: 1; }
+        .wa-topbar-name { font-size: 15px; font-weight: 600; color: #e9edef; }
+        .wa-topbar-status { font-size: 12px; color: #8696A0; }
+        .wa-topbar-actions {
+            display: flex; gap: 18px; color: #aebac1;
+        }
+        .wa-chat-bg {
+            background: #0B141A;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cdefs%3E%3Cpattern id='p' width='40' height='40' patternUnits='userSpaceOnUse'%3E%3Crect width='40' height='40' fill='%230B141A'/%3E%3Ccircle cx='20' cy='20' r='1' fill='%23111B21'/%3E%3C/pattern%3E%3C/defs%3E%3Crect width='200' height='200' fill='url(%23p)'/%3E%3C/svg%3E");
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            min-height: 320px;
+        }
+        .wa-bubble {
+            max-width: 78%;
+            padding: 6px 8px 2px;
+            border-radius: 8px;
+            font-size: 13.5px;
+            color: #e9edef;
+            line-height: 1.4;
+            position: relative;
+        }
+        .wa-bubble-in {
+            align-self: flex-start;
+            background: #1F2C34;
+            border-radius: 0 8px 8px 8px;
+        }
+        .wa-bubble-out {
+            align-self: flex-end;
+            background: #005C4B;
+            border-radius: 8px 0 8px 8px;
+        }
+        .wa-bubble-text { padding: 2px 4px 16px; }
+        .wa-bubble-time {
+            position: absolute;
+            bottom: 4px; right: 8px;
+            font-size: 10px;
+            color: rgba(255,255,255,0.45);
+            display: flex; align-items: center; gap: 3px;
+        }
+        .wa-bubble-time .wa-check { color: #53bdeb; }
+        .wa-audio-bubble {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 8px 18px;
+        }
+        .wa-audio-avatar {
+            width: 40px; height: 40px;
+            border-radius: 50%;
+            overflow: hidden;
+            flex-shrink: 0;
+            background: linear-gradient(135deg, var(--wa-dark), var(--wa-darker));
+            display: flex; align-items: center; justify-content: center;
+        }
+        .wa-audio-avatar img { width: 100%; height: 100%; object-fit: cover; }
+        .wa-audio-avatar svg { width: 20px; height: 20px; }
+        .wa-audio-play {
+            width: 28px; height: 28px;
+            flex-shrink: 0;
+            color: #aebac1;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .wa-audio-wave {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            height: 28px;
+        }
+        .wa-audio-wave span {
+            width: 3px;
+            border-radius: 2px;
+            background: #8696A0;
+        }
+        .wa-audio-dur { font-size: 11px; color: #8696A0; flex-shrink: 0; }
+        .wa-emoji-row {
+            align-self: flex-end;
+            background: #005C4B;
+            border-radius: 8px 0 8px 8px;
+            padding: 4px 8px 18px;
+            font-size: 28px;
+            letter-spacing: 2px;
+            position: relative;
+        }
+
+        /* ── WA CONTACTS LIST ── */
+        .wa-contacts-screen {
+            border-radius: 16px;
+            overflow: hidden;
+            background: #111B21;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+            margin-top: 14px;
+        }
+        .wa-contacts-topbar {
+            background: #1F2C34;
+            padding: 10px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .wa-contacts-topbar-left {
+            display: flex; align-items: center; gap: 8px;
+            font-size: 18px; font-weight: 600; color: #e9edef;
+        }
+        .wa-contacts-topbar-right {
+            display: flex; gap: 18px; color: #aebac1;
+        }
+        .wa-contacts-tabs {
+            display: flex;
+            background: #1F2C34;
+            padding: 0 16px;
+        }
+        .wa-contacts-tab {
+            padding: 8px 14px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #8696A0;
+        }
+        .wa-contacts-tab.active {
+            color: #25D366;
+            border-bottom: 2px solid #25D366;
+        }
+        .wa-contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 16px;
+            border-bottom: 1px solid rgba(255,255,255,0.04);
+        }
+        .wa-contact-avatar {
+            width: 44px; height: 44px;
+            border-radius: 50%;
+            overflow: hidden;
+            flex-shrink: 0;
+            background: linear-gradient(135deg, var(--wa-dark), var(--wa-darker));
+            display: flex; align-items: center; justify-content: center;
+        }
+        .wa-contact-avatar img { width: 100%; height: 100%; object-fit: cover; }
+        .wa-contact-avatar svg { width: 22px; height: 22px; }
+        .wa-contact-info { flex: 1; min-width: 0; }
+        .wa-contact-name {
+            font-size: 15px; font-weight: 500; color: #e9edef;
+            white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+        }
+        .wa-contact-last {
+            font-size: 13px; color: #8696A0;
+            white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+        }
+        .wa-contact-time { font-size: 11px; color: #8696A0; flex-shrink: 0; }
+
+        .wa-screen-blur {
+            position: relative;
+        }
+        .wa-screen-blur > *:not(.wa-screen-overlay) {
+            filter: blur(2.5px);
+        }
+        .wa-screen-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, rgba(11,20,26,0.1), rgba(11,20,26,0.85) 60%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            padding-bottom: 24px;
+            gap: 8px;
+            z-index: 2;
+        }
+        .wa-screen-overlay p {
+            font-size: 14px; font-weight: 700; color: rgba(255,255,255,0.8);
+        }
+
+        /* ── PHOTOS GRID ── */
+        .photos-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 4px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .photo-slot {
+            aspect-ratio: 1;
+            background: #2a3942;
+            position: relative;
+            display: flex; align-items: center; justify-content: center;
+        }
+        .photo-slot img {
+            width: 100%; height: 100%;
+            object-fit: cover;
+        }
+        .photo-lock {
+            position: absolute;
+            inset: 0;
+            display: flex; flex-direction: column;
+            align-items: center; justify-content: center;
+            gap: 4px;
+        }
+        .photo-lock svg { color: rgba(255,255,255,0.7); }
+        .photo-lock span { font-size: 10px; font-weight: 600; color: rgba(255,255,255,0.5); }
+
+        /* ── MAP PREVIEW ── */
+        .map-container {
+            position: relative;
+            border-radius: 14px;
+            overflow: hidden;
+            height: 220px;
+        }
+        .map-container iframe {
+            width: 100%; height: 100%; border: none;
+        }
+        .map-pin {
+            position: absolute;
+            left: 50%; top: 50%;
+            transform: translate(-50%, -100%);
+            z-index: 2;
+            pointer-events: none;
+        }
+        .pin-head {
+            width: 20px; height: 20px;
+            background: var(--danger);
+            border-radius: 50% 50% 50% 0;
+            transform: rotate(-45deg);
+            border: 2px solid #fff;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+        .pin-pulse {
+            position: absolute;
+            bottom: -4px; left: 50%;
+            transform: translateX(-50%);
+            width: 12px; height: 12px;
+            background: rgba(229,57,53,0.3);
+            border-radius: 50%;
+            animation: pinPulse 2s ease-out infinite;
+        }
+        @keyframes pinPulse {
+            0% { transform: translateX(-50%) scale(1); opacity: 1; }
+            100% { transform: translateX(-50%) scale(4); opacity: 0; }
+        }
+        .map-lock-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex; flex-direction: column;
+            align-items: center; justify-content: center;
+            gap: 10px;
+            background: rgba(0,0,0,0.45);
+        }
+        .map-lock-overlay svg { color: rgba(255,255,255,0.7); }
+        .map-lock-overlay p { font-size: 13px; font-weight: 700; color: rgba(255,255,255,0.75); }
+
+        /* ── PAYMENT BOX ── */
+        .payment-box {
+            background: var(--card);
+            border-radius: 24px;
+            padding: 32px 22px 30px;
+            margin: 26px 0;
+            box-shadow: 0 14px 44px rgba(37,211,102,0.20), 0 4px 16px rgba(0,0,0,0.06);
+            border: 2px solid var(--wa-green);
+            text-align: center;
+            position: relative;
+        }
+        .payment-desc {
+            font-size: 14px; font-weight: 600; color: var(--text);
+            margin-bottom: 20px; line-height: 1.5;
+        }
+        .payment-desc .accent {
+            background: linear-gradient(135deg, var(--wa-green), var(--wa-dark));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: 800;
+        }
+        .price-box {
+            background: #f9fafb;
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #e5e7eb;
+        }
+        .price-old { color: var(--danger); font-size: 14px; font-weight: 600; text-decoration: line-through; margin-bottom: 8px; }
+        .price-new {
+            font-size: 52px; font-weight: 900; line-height: 1;
+            color: #25D366;
+        }
+        .price-cents { font-size: 24px; font-weight: 700; color: #25D366; }
+        .price-installment {
+            font-size: 13px; color: var(--muted); margin-top: 6px;
+        }
+
+        .checkout-btn {
+            width: 100%;
+            background: linear-gradient(135deg, #128C7E, #25D366);
+            color: #fff;
+            font-size: 17px;
+            font-weight: 900;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            border: none;
+            border-radius: 18px;
+            padding: 18px 16px;
+            cursor: pointer;
+            box-shadow: 0 4px 28px rgba(37,211,102,0.38);
+            animation: checkoutPulse 2.5s ease-in-out infinite;
+        }
+        @keyframes checkoutPulse {
+            0%   { box-shadow: 0 4px 28px rgba(37,211,102,0.38), 0 0 0 0 rgba(37,211,102,0.45); }
+            70%  { box-shadow: 0 4px 28px rgba(37,211,102,0.38), 0 0 0 16px rgba(37,211,102,0); }
+            100% { box-shadow: 0 4px 28px rgba(37,211,102,0.38), 0 0 0 0 rgba(37,211,102,0); }
+        }
+        .secure-text { font-size: 11px; color: #9ca3af; margin-top: 12px; }
+
+        /* ── TESTIMONIALS ── */
+        .testimonials { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+        .testimonial-item {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 16px;
+        }
+        .testimonial-header {
+            display: flex; align-items: center; gap: 10px; margin-bottom: 8px;
+        }
+        .testimonial-avatar {
+            width: 38px; height: 38px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--wa-green), var(--wa-dark));
+            display: flex; align-items: center; justify-content: center;
+            font-size: 16px;
+        }
+        .testimonial-name { font-size: 14px; font-weight: 700; color: var(--text); }
+        .testimonial-stars { font-size: 12px; color: #f59e0b; }
+        .testimonial-text { font-size: 13px; color: var(--muted); line-height: 1.5; font-style: italic; }
+
+        /* ── FINAL CTA ── */
+        .final-cta {
+            text-align: center;
+            margin-top: 8px;
+        }
+        .final-cta h2 {
+            font-size: clamp(20px, 5vw, 26px);
+            font-weight: 900;
+            color: var(--text);
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+        .final-cta h2 .accent {
+            background: linear-gradient(135deg, var(--wa-green), var(--wa-dark));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .final-cta p { font-size: 14px; color: var(--muted); margin-bottom: 18px; line-height: 1.5; }
+
+        /* ── FEATURES LIST ── */
+        .features-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin: 14px 0;
+        }
+        .feature-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: rgba(37,211,102,0.08);
+            border: 1px solid rgba(37,211,102,0.2);
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-size: 11px;
+            font-weight: 600;
+            color: var(--wa-dark);
+        }
+    
+        /* === avatar fill enquanto carrega === */
+        .profile-avatar, .pm-avatar, .wa-avatar-inner, .avatar-inner {
+            background: linear-gradient(135deg,#25D366,#128C7E) !important;
+        }
+        .wa-avatar-inner, .pm-avatar, .profile-avatar:not(img) { animation: waAvatarPulse 1.8s ease-in-out infinite; }
+        @keyframes waAvatarPulse {
+            0%,100% { box-shadow: 0 0 0 0 rgba(37,211,102,0.55); }
+            50% { box-shadow: 0 0 0 7px rgba(37,211,102,0); }
+        }
+    </style>
+</head>
+<body>
+
+<!-- URGENCY HEADER -->
+<div id="urgency-header">
+    <div class="urgency-clock">
+        <span class="clock-label">Os dados serão apagados em</span>
+        <span id="countdown">06:00</span>
+        <span class="clock-label">minutos</span>
+    </div>
+</div>
+<div id="header-spacer"></div>
+
+<div class="container">
+
+    <!-- LOGO -->
+    <div class="logo-section">
+        <img src="images/logo-radarai.png" alt="RadarAI">
+    </div>
+
+    <!-- RESULTADO / ALERTA -->
+    <div class="emergency-alert">
+        <h2>Encontramos conteúdo suspeito no WhatsApp de <span class="phone-display">+0000</span></h2>
+        <p>
+            Nossa análise detectou <strong>58 mensagens suspeitas</strong>, <strong>fotos e vídeos ocultos</strong> e também dados de localização.
+            <strong>Seu relacionamento pode estar em perigo.</strong>
+        </p>
+    </div>
+
+    <!-- PERFIL + RELATÓRIO (fundidos) -->
+    <div class="profile-card">
+        <div class="profile-row">
+            <div class="profile-avatar-wrap">
+                <div class="wa-avatar-ring">
+                    <div class="wa-avatar-inner" id="cta-avatar-wrap">
+                        <svg id="cta-avatar-icon" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5">
+                            <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                        <img id="cta-avatar-photo" src="" alt="" style="display:none;width:100%;height:100%;object-fit:cover;border-radius:50%;">
+                    </div>
+                </div>
+            </div>
+            <div class="profile-info">
+                <div class="profile-phone" id="display-phone">+0000</div>
+                <div class="profile-label">Número analisado</div>
+                <div class="profile-status">
+                    <span class="status-dot"></span>
+                    WhatsApp ativo
+                </div>
+            </div>
+        </div>
+        <div class="report-inline">
+            <p>
+                Este número se comunica com frequência com uma pessoa que está perto de <strong><span id="user-city" class="city-display" style="color:var(--danger);">...</span></strong>
+            </p>
+            <span class="precision">Precisão do relatório: 98%</span>
+            <div class="report-date" id="report-date"></div>
+        </div>
+    </div>
+
+    <!-- FINDINGS LIST -->
+    <div class="findings-card">
+        <h3>Resultados da análise</h3>
+
+        <div class="finding-item">
+            <div class="finding-icon red">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+            </div>
+            <div class="finding-text">
+                Encontramos <span class="count">58</span> mensagens suspeitas no WhatsApp
+            </div>
+        </div>
+
+        <div class="finding-item">
+            <div class="finding-icon orange">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 9v2m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div class="finding-text">
+                <span class="count">13</span> mensagens contendo a palavra <span class="keyword">“sexy”</span>
+            </div>
+        </div>
+
+        <div class="finding-item">
+            <div class="finding-icon red">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+            </div>
+            <div class="finding-text">
+                <span class="count">41</span> mensagens contendo a palavra <span class="keyword">“amor”</span>
+            </div>
+        </div>
+
+        <div class="finding-item">
+            <div class="finding-icon orange">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>
+            <div class="finding-text">
+                <span class="count">20</span> fotos e <span class="count">5</span> vídeos estão ocultos por uma senha no celular
+            </div>
+        </div>
+
+        <div class="finding-item">
+            <div class="finding-icon purple">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 9v2m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div class="finding-text">
+                <span class="count">8</span> mensagens contendo a palavra <span class="keyword">“segredo”</span>
+            </div>
+        </div>
+
+        <div class="finding-item">
+            <div class="finding-icon green">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+            </div>
+            <div class="finding-text">
+                Um <strong>contato não salvo</strong> envia várias mensagens com frequência e diz que <span class="keyword">está com saudades de você</span>
+            </div>
+        </div>
+
+        <div class="finding-item">
+            <div class="finding-icon blue">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <div class="finding-text">
+                <span class="count">9</span> imagens recebidas em <strong>visualização única</strong> foram identificadas e restauradas
+            </div>
+        </div>
+
+        <div class="finding-item">
+            <div class="finding-icon red">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="finding-text">
+                <span class="count">7</span> locais suspeitos foram detectados perto de <span class="keyword city-display">...</span>
+            </div>
+        </div>
+
+        <div class="finding-item">
+            <div class="finding-icon orange">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5A11 11 0 0014.5 16L16 13.5l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2"/></svg>
+            </div>
+            <div class="finding-text">
+                <span class="count">2</span> conversas arquivadas foram marcadas como <strong>suspeitas</strong>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── RESULT BADGE ── -->
+    <div class="result-badge">
+        <strong class="badge-title">Espionagem concluída 100%!</strong>
+        <span class="badge-sub">
+            Encontramos conteúdo comprometedor<br>
+            no WhatsApp de <span class="phone-hi" id="badge-phone">+0000</span>
+        </span>
+    </div>
+
+    <div class="scroll-arrow">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7"/></svg>
+    </div>
+
+    <!-- ───────────── DISCOVERIES ─────────────── -->
+    <div class="discoveries">
+
+        <!-- DISCOVERY 1: Mensajes eliminados -->
+        <div class="discovery-item">
+            <div class="disc-alert-badge">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg>
+                MENSAGENS APAGADAS RECUPERADAS
+            </div>
+            <div class="disc-header">
+                <h3 class="disc-title">
+                    Recuperamos as <span class="accent">mensagens apagadas</span> do WhatsApp de <span class="phone-hi phone-display">+0000</span>
+                </h3>
+                <p class="disc-desc">
+                    Conversas que foram apagadas, mas que <strong>nosso sistema conseguiu recuperar.</strong>
+                    <span class="phone-display">+0000</span> não sabe que estamos com elas.
+                </p>
+            </div>
+
+            <!-- REALISTIC WHATSAPP CHAT SCREEN -->
+            <div class="wa-screen">
+                <!-- Status bar -->
+                <div class="wa-statusbar">
+                    <span>14:23</span>
+                    <div style="display:flex;gap:4px;align-items:center;">
+                        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8l3 3 3-3c-1.65-1.66-4.34-1.66-6 0zm-4-4l2 2c2.76-2.76 7.24-2.76 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg>
+                        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M2 22h20V2z M12 12V2.1C6.5 2.6 2.1 6.5 2 12h10z"/></svg>
+                        <svg width="22" height="12" fill="currentColor" viewBox="0 0 28 14"><rect x="0" y="1" width="22" height="12" rx="2" ry="2" stroke="currentColor" stroke-width="1" fill="none"/><rect x="2" y="3" width="14" height="8" rx="1" fill="currentColor"/><rect x="23" y="4" width="3" height="6" rx="1" fill="currentColor" opacity=".4"/></svg>
+                    </div>
+                </div>
+
+                <!-- Top bar with profile photo -->
+                <div class="wa-topbar">
+                    <div class="wa-topbar-back">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+                    </div>
+                    <div class="wa-topbar-avatar" id="wa-screen-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <div class="wa-topbar-info">
+                        <div class="wa-topbar-name phone-display">+0000</div>
+                        <div class="wa-topbar-status">online</div>
+                    </div>
+                    <div class="wa-topbar-actions">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M15.6 11.6L22 7v10l-6.4-4.6M2 5h12a2 2 0 012 2v10a2 2 0 01-2 2H2V5z"/></svg>
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.362 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+                    </div>
+                </div>
+
+                <!-- Chat messages -->
+                <div class="wa-chat-bg wa-screen-blur">
+                    <!-- Incoming text -->
+                    <div class="wa-bubble wa-bubble-in">
+                        <div class="wa-bubble-text">Meu amor, estou com tanta saudade de você &#x1F60D;</div>
+                        <div class="wa-bubble-time">14:02</div>
+                    </div>
+                    <!-- Outgoing text -->
+                    <div class="wa-bubble wa-bubble-out">
+                        <div class="wa-bubble-text">Estou morrendo de vontade de te ver</div>
+                        <div class="wa-bubble-time">14:03 <span class="wa-check">&#10003;&#10003;</span></div>
+                    </div>
+                    <!-- Incoming text -->
+                    <div class="wa-bubble wa-bubble-in">
+                        <div class="wa-bubble-text">Também estou com saudade de você, mas você sabe que não é fácil eu sair</div>
+                        <div class="wa-bubble-time">14:04</div>
+                    </div>
+                    <!-- Outgoing text -->
+                    <div class="wa-bubble wa-bubble-out">
+                        <div class="wa-bubble-text">Eu sei, meu amor. Dá um jeito de vir me ver hoje &#x1F622;</div>
+                        <div class="wa-bubble-time">14:05 <span class="wa-check">&#10003;&#10003;</span></div>
+                    </div>
+                    <!-- Incoming audio with profile photo -->
+                    <div class="wa-bubble wa-bubble-in" style="padding:0;">
+                        <div class="wa-audio-bubble">
+                            <div class="wa-audio-play">
+                                <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                            <div class="wa-audio-wave">
+                                <span style="height:6px"></span><span style="height:14px"></span><span style="height:8px"></span>
+                                <span style="height:18px"></span><span style="height:10px"></span><span style="height:4px"></span>
+                                <span style="height:16px"></span><span style="height:6px"></span><span style="height:12px"></span>
+                                <span style="height:8px"></span><span style="height:14px"></span><span style="height:4px"></span>
+                                <span style="height:10px"></span><span style="height:18px"></span><span style="height:6px"></span>
+                                <span style="height:12px"></span><span style="height:8px"></span>
+                            </div>
+                            <div class="wa-audio-avatar wa-dynamic-avatar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            </div>
+                        </div>
+                        <div class="wa-bubble-time" style="right:12px;">0:06 </div>
+                    </div>
+                    <!-- Outgoing text -->
+                    <div class="wa-bubble wa-bubble-out">
+                        <div class="wa-bubble-text">Vou tentar arrumar um tempo para te ver em breve &#x1F618;</div>
+                        <div class="wa-bubble-time">14:08 <span class="wa-check">&#10003;&#10003;</span></div>
+                    </div>
+                    <!-- Incoming text -->
+                    <div class="wa-bubble wa-bubble-in">
+                        <div class="wa-bubble-text">Tá bom, eu te espero &#x1F60D;&#x1F60D;&#x1F60D;&#x1F60D;</div>
+                        <div class="wa-bubble-time">14:09</div>
+                    </div>
+                    <!-- Incoming audio with profile photo -->
+                    <div class="wa-bubble wa-bubble-in" style="padding:0;">
+                        <div class="wa-audio-bubble">
+                            <div class="wa-audio-play">
+                                <svg width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                            <div class="wa-audio-wave">
+                                <span style="height:10px"></span><span style="height:4px"></span><span style="height:16px"></span>
+                                <span style="height:8px"></span><span style="height:12px"></span><span style="height:6px"></span>
+                                <span style="height:18px"></span><span style="height:10px"></span><span style="height:4px"></span>
+                                <span style="height:14px"></span><span style="height:8px"></span><span style="height:12px"></span>
+                                <span style="height:6px"></span>
+                            </div>
+                            <div class="wa-audio-avatar wa-dynamic-avatar">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                            </div>
+                        </div>
+                        <div class="wa-bubble-time" style="right:12px;">0:08</div>
+                    </div>
+                    <!-- Outgoing text -->
+                    <div class="wa-bubble wa-bubble-out">
+                        <div class="wa-bubble-text">Te amoooooo</div>
+                        <div class="wa-bubble-time">14:10 <span class="wa-check">&#10003;&#10003;</span></div>
+                    </div>
+                    <!-- Incoming -->
+                    <div class="wa-bubble wa-bubble-in">
+                        <div class="wa-bubble-text">Eu também, meu amor &#x2764;&#xFE0F;&#x1F525;</div>
+                        <div class="wa-bubble-time">14:11</div>
+                    </div>
+                    <!-- Outgoing emojis -->
+                    <div class="wa-emoji-row">
+                        &#x2764;&#xFE0F;&#x2764;&#xFE0F;&#x2764;&#xFE0F;&#x2764;&#xFE0F;&#x2764;&#xFE0F;
+                        <div class="wa-bubble-time"><span class="wa-check">&#10003;&#10003;</span></div>
+                    </div>
+
+                    <!-- Overlay -->
+                    <div class="wa-screen-overlay">
+                        <svg width="32" height="32" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" viewBox="0 0 24 24">
+                            <rect x="3" y="11" width="18" height="11" rx="2"/>
+                            <path d="M7 11V7a5 5 0 0110 0v4"/>
+                        </svg>
+                        <p>Conversa bloqueada</p>
+                    </div>
+                </div>
+
+                <!-- Bottom input bar -->
+                <div style="background:#1F2C34;padding:8px 10px;display:flex;align-items:center;gap:8px;">
+                    <div style="background:#2A3942;flex:1;border-radius:20px;padding:8px 14px;display:flex;align-items:center;gap:8px;">
+                        <svg width="20" height="20" fill="none" stroke="#8696A0" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
+                        <span style="font-size:13px;color:#8696A0;">Mensagem</span>
+                        <div style="margin-left:auto;display:flex;gap:14px;">
+                            <svg width="18" height="18" fill="none" stroke="#8696A0" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21.44 11.05l-9.19 9.19a6 6 0 01-8.49-8.49l9.19-9.19a4 4 0 015.66 5.66l-9.2 9.19a2 2 0 01-2.83-2.83l8.49-8.48"/></svg>
+                            <svg width="18" height="18" fill="none" stroke="#8696A0" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                        </div>
+                    </div>
+                    <div style="width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#25D366,#00BFA5);display:flex;align-items:center;justify-content:center;">
+                        <svg width="20" height="20" fill="#fff" viewBox="0 0 24 24"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2M12 19v4M8 23h8"/></svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- WHATSAPP CONTACTS LIST -->
+            <div class="wa-contacts-screen wa-screen-blur" style="margin-top:14px;">
+                <!-- Top bar -->
+                <div class="wa-contacts-topbar">
+                    <div class="wa-contacts-topbar-left">
+                        <span>WhatsApp</span>
+                    </div>
+                    <div class="wa-contacts-topbar-right">
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+                        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg>
+                    </div>
+                </div>
+                <!-- Tabs -->
+                <div class="wa-contacts-tabs">
+                    <div class="wa-contacts-tab active">Todas</div>
+                    <div class="wa-contacts-tab">Não lidas</div>
+                    <div class="wa-contacts-tab">Grupos</div>
+                </div>
+                <!-- Contact list -->
+                <div style="padding:4px 0;">
+                    <div class="wa-contact-item">
+                        <div class="wa-contact-avatar wa-dynamic-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        </div>
+                        <div class="wa-contact-info">
+                            <div class="wa-contact-name">+52 55 <span style="filter:blur(4px);">XXXX-XXXX</span></div>
+                            <div class="wa-contact-last">Transporte</div>
+                        </div>
+                        <div class="wa-contact-time">14:23</div>
+                    </div>
+                    <div class="wa-contact-item">
+                        <div class="wa-contact-avatar wa-dynamic-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        </div>
+                        <div class="wa-contact-info">
+                            <div class="wa-contact-name">+52 55 <span style="filter:blur(4px);">XXXX-XXXX</span></div>
+                            <div class="wa-contact-last">Você pode vir hoje, amiga?</div>
+                        </div>
+                        <div class="wa-contact-time">14:07</div>
+                    </div>
+                    <div class="wa-contact-item">
+                        <div class="wa-contact-avatar wa-dynamic-avatar">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                        </div>
+                        <div class="wa-contact-info">
+                            <div class="wa-contact-name">+52 55 <span style="filter:blur(4px);">XXXX-XXXX</span></div>
+                            <div class="wa-contact-last">Oi, tudo bem, meu amigo?</div>
+                        </div>
+                        <div class="wa-contact-time">13:58</div>
+                    </div>
+                </div>
+
+                <!-- Overlay -->
+                <div class="wa-screen-overlay">
+                    <svg width="32" height="32" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="1.5" viewBox="0 0 24 24">
+                        <rect x="3" y="11" width="18" height="11" rx="2"/>
+                        <path d="M7 11V7a5 5 0 0110 0v4"/>
+                    </svg>
+                    <p>Contatos bloqueados</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- DISCOVERY 2: Fotos privadas -->
+        <div class="discovery-item">
+            <div class="disc-alert-badge orange">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                FOTOS PRIVADAS INTERCEPTADAS
+            </div>
+            <div class="disc-header">
+                <h3 class="disc-title">
+                    Encontramos <span class="accent">fotos enviadas em privado</span> por <span class="phone-hi phone-display">+0000</span>
+                </h3>
+                <p class="disc-desc">
+                    Imagens enviadas em conversas privadas que <strong>somem depois de abertas.</strong>
+                    Já as salvamos para você.
+                </p>
+            </div>
+            <div class="photos-grid">
+                <div class="photo-slot" style="grid-column:span 2; grid-row:span 2; aspect-ratio:1;">
+                    <img src="https://verdade-secreta.online/try/Foto-1.webp" alt="" loading="lazy">
+                    <div class="photo-lock">
+                        <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                            <rect x="3" y="11" width="18" height="11" rx="2"/>
+                            <path d="M7 11V7a5 5 0 0110 0v4"/>
+                        </svg>
+                        <span>Bloqueada</span>
+                    </div>
+                </div>
+                <div class="photo-slot">
+                    <img src="https://verdade-secreta.online/try/Foto-2.webp" alt="" loading="lazy">
+                    <div class="photo-lock"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+                </div>
+                <div class="photo-slot">
+                    <img src="https://verdade-secreta.online/try/Foto-3.webp" alt="" loading="lazy">
+                    <div class="photo-lock"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+                </div>
+                <div class="photo-slot">
+                    <img src="https://verdade-secreta.online/try/Foto-4.webp" alt="" loading="lazy">
+                    <div class="photo-lock"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+                </div>
+                <div class="photo-slot">
+                    <img src="https://verdade-secreta.online/try/Foto-5.webp" alt="" loading="lazy">
+                    <div class="photo-lock"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+                </div>
+                <div class="photo-slot">
+                    <img src="https://verdade-secreta.online/try/Foto-6.webp" alt="" loading="lazy">
+                    <div class="photo-lock"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── COMO FUNCIONA ── -->
+    <div style="background:var(--card);border:1px solid #e5e7eb;border-radius:20px;padding:22px 20px;margin:16px 0;box-shadow:0 4px 20px rgba(0,0,0,0.05);">
+        <h3 style="text-align:center;font-size:16px;font-weight:800;color:var(--text);margin-bottom:18px;">Como receber seu relatório</h3>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+            <div style="display:flex;align-items:center;gap:12px;">
+                <div style="flex-shrink:0;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#128C7E,#25D366);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;">1</div>
+                <div style="font-size:14px;color:var(--text);line-height:1.4;">Pague de forma <strong>segura</strong> — acesso instantâneo</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;">
+                <div style="flex-shrink:0;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#128C7E,#25D366);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;">2</div>
+                <div style="font-size:14px;color:var(--text);line-height:1.4;">Receba o <strong>relatório completo</strong> por e-mail</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:12px;">
+                <div style="flex-shrink:0;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#128C7E,#25D366);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px;">3</div>
+                <div style="font-size:14px;color:var(--text);line-height:1.4;">Veja as <strong>mensagens, as fotos e a localização</strong></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── PAYMENT BOX 1 ── -->
+    <div class="payment-box">
+        <div class="logo-section" style="margin-bottom:14px;">
+            <img src="images/logo-radarai.png" alt="RadarAI">
+        </div>
+        <div class="payment-desc">
+            Com o <span class="accent">RadarAI</span>, você terá acesso completo ao WhatsApp do seu parceiro por apenas:
+        </div>
+        <div class="price-box">
+            <p class="price-old">De: R$ 493 <span style="display:inline-block;background:#DCF8C6;color:#128C7E;font-weight:800;font-size:11px;padding:2px 8px;border-radius:20px;text-decoration:none;vertical-align:middle;">-72 %</span></p>
+            <div style="line-height:1;">
+                <span class="price-cents">R$</span><span class="price-new">137,90</span>
+            </div>
+            <p style="font-size:13px;color:#128C7E;font-weight:700;margin-top:8px;">Você economiza R$ 355 hoje</p>
+        </div>
+        <a id="checkout-btn" href="https://pagsegurooficial.lovable.app" class="checkout-btn checkout-link" style="text-decoration:none;display:block;text-align:center;">
+            DESBLOQUEAR O ACESSO AGORA
+        </a>
+        <p class="secure-text">🔒 Pagamento 100% seguro e anônimo</p>
+        <div class="features-list">
+            <span class="feature-tag">Garantia de 30 dias</span>
+            <span class="feature-tag">Acesso por 1 ano</span>
+            <span class="feature-tag">Até 3 números</span>
+            <span class="feature-tag">100% anônimo</span>
+        </div>
+    </div>
+
+
+    <!-- ── MORE DISCOVERIES ── -->
+    <div class="discoveries">
+
+        <!-- DISCOVERY 3: Ultima conexao -->
+        <div class="discovery-item">
+            <div class="disc-alert-badge green">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                ÚLTIMA CONEXÃO DETECTADA
+            </div>
+            <div class="disc-header">
+                <h3 class="disc-title">
+                    <span class="phone-hi phone-display">+0000</span> ficou online em um
+                    <span class="accent">horário diferente do informado</span>
+                </h3>
+                <p class="disc-desc">
+                    Detectamos o horário exato da última conexão de <span class="phone-display">+0000</span>,
+                    mesmo com o status <strong>“última conexão” oculto.</strong>
+                </p>
+            </div>
+            <div style="background:#0B141A;border-radius:14px;padding:16px;position:relative;overflow:hidden;">
+                <div style="filter:blur(5px);">
+                    <div style="display:flex;flex-direction:column;gap:10px;">
+                        <div style="display:flex;align-items:center;gap:12px;">
+                            <div style="width:36px;height:36px;border-radius:50%;background:#128C7E;flex-shrink:0;display:flex;align-items:center;justify-content:center;">
+                                <svg width="18" height="18" fill="none" stroke="#fff" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div>
+                                <div style="font-size:13px;font-weight:700;color:#e9edef;">02:47 AM</div>
+                                <div style="font-size:11px;color:#8696A0;">Conectado por 34 minutos</div>
+                            </div>
+                        </div>
+                        <div style="display:flex;align-items:center;gap:12px;">
+                            <div style="width:36px;height:36px;border-radius:50%;background:#E53935;flex-shrink:0;display:flex;align-items:center;justify-content:center;opacity:.8;">
+                                <svg width="18" height="18" fill="none" stroke="#fff" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div>
+                                <div style="font-size:13px;font-weight:700;color:#e9edef;">11:32 PM</div>
+                                <div style="font-size:11px;color:#8696A0;">Conectado por 18 minutos</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:rgba(11,20,26,0.6);">
+                    <svg width="28" height="28" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                    <p style="font-size:13px;font-weight:700;color:rgba(255,255,255,.7);">Dados bloqueados</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- DISCOVERY 4: Localizacao -->
+        <div class="discovery-item">
+            <div class="disc-alert-badge purple">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                LOCALIZAÇÃO SUSPEITA DETECTADA
+            </div>
+            <div class="disc-header">
+                <h3 class="disc-title">
+                    <span class="phone-hi phone-display">+0000</span> compartilhou a <span class="accent">localização em segredo</span> na noite passada
+                </h3>
+                <p class="disc-desc">
+                    Detectamos que <span class="phone-display">+0000</span> estava em um lugar diferente do que foi informado a você.
+                    <strong>O mapa preciso fica bloqueado até a confirmação do seu acesso.</strong>
+                </p>
+            </div>
+            <div class="map-container" id="map-area">
+                <div style="width:100%;height:100%;background:linear-gradient(135deg,#064E3B,#075E54,#128C7E);display:flex;align-items:center;justify-content:center;">
+                    <svg width="100%" height="100%" viewBox="0 0 300 170" xmlns="http://www.w3.org/2000/svg" style="filter:blur(3px);opacity:.5;">
+                        <rect fill="#1a2633" width="300" height="170"/>
+                        <line x1="0" y1="85" x2="300" y2="85" stroke="#2a3942" stroke-width="8"/>
+                        <line x1="150" y1="0" x2="150" y2="170" stroke="#2a3942" stroke-width="8"/>
+                        <line x1="0" y1="40" x2="300" y2="40" stroke="#243240" stroke-width="2"/>
+                        <line x1="0" y1="130" x2="300" y2="130" stroke="#243240" stroke-width="2"/>
+                        <line x1="75" y1="0" x2="75" y2="170" stroke="#243240" stroke-width="2"/>
+                        <line x1="225" y1="0" x2="225" y2="170" stroke="#243240" stroke-width="2"/>
+                        <circle cx="150" cy="85" r="16" fill="rgba(229,57,53,0.3)" stroke="#E53935" stroke-width="2"/>
+                        <circle cx="150" cy="85" r="6" fill="#E53935"/>
+                    </svg>
+                </div>
+                <div class="map-pin">
+                    <div class="pin-pulse"></div>
+                    <div class="pin-head"></div>
+                </div>
+                <div class="map-lock-overlay">
+                    <svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                    <p>Localização bloqueada</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- DISCOVERY 5: Audios -->
+        <div class="discovery-item">
+            <div class="disc-alert-badge orange">
+                <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2M12 19v4M8 23h8"/></svg>
+                ÁUDIOS SUSPEITOS ENCONTRADOS
+            </div>
+            <div class="disc-header">
+                <h3 class="disc-title">
+                    Interceptamos <span class="accent">áudios enviados</span> por <span class="phone-hi phone-display">+0000</span>
+                </h3>
+                <p class="disc-desc">
+                    <span class="count" style="color:#ff6b6b;">12</span> áudios foram capturados e transcritos. Alguns contêm <strong>conteúdo íntimo e comprometedor.</strong>
+                </p>
+            </div>
+            <div style="background:#0B141A;border-radius:14px;padding:16px;position:relative;overflow:hidden;">
+                <div style="filter:blur(4px);">
+                    <div style="display:flex;flex-direction:column;gap:12px;">
+                        <div style="display:flex;align-items:center;gap:10px;">
+                            <div style="width:32px;height:32px;border-radius:50%;background:#128C7E;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <svg width="16" height="16" fill="#fff" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                            <div style="flex:1;height:24px;background:#202C33;border-radius:12px;overflow:hidden;">
+                                <div style="display:flex;align-items:center;gap:2px;height:100%;padding:0 8px;">
+                                    <div style="width:3px;height:8px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:14px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:6px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:18px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:10px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:4px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:16px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:8px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:12px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:6px;background:#25D366;border-radius:2px;"></div>
+                                </div>
+                            </div>
+                            <span style="font-size:11px;color:#8696A0;">0:34</span>
+                        </div>
+                        <div style="display:flex;align-items:center;gap:10px;">
+                            <div style="width:32px;height:32px;border-radius:50%;background:#128C7E;display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+                                <svg width="16" height="16" fill="#fff" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                            </div>
+                            <div style="flex:1;height:24px;background:#202C33;border-radius:12px;overflow:hidden;">
+                                <div style="display:flex;align-items:center;gap:2px;height:100%;padding:0 8px;">
+                                    <div style="width:3px;height:12px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:6px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:18px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:4px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:14px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:8px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:10px;background:#25D366;border-radius:2px;"></div>
+                                    <div style="width:3px;height:16px;background:#25D366;border-radius:2px;"></div>
+                                </div>
+                            </div>
+                            <span style="font-size:11px;color:#8696A0;">1:12</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:rgba(11,20,26,0.6);">
+                    <svg width="28" height="28" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                    <p style="font-size:13px;font-weight:700;color:rgba(255,255,255,.7);">Áudios bloqueados</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── GUARANTEE / REEMBOLSO ── -->
+    <style>
+        .guarantee-note {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            max-width: 480px;
+            margin: 16px auto 20px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(15,23,42,0.08);
+            text-align: center;
+        }
+        .guarantee-note svg {
+            width: 16px; height: 16px;
+            flex-shrink: 0;
+            color: #94a3b8;
+        }
+        .guarantee-note p {
+            font-size: 12.5px;
+            color: #64748b;
+            line-height: 1.55;
+        }
+        .guarantee-note p strong { color: #0f172a; font-weight: 700; }
+        @media (max-width: 480px) {
+            .guarantee-note { flex-direction: column; margin: 14px auto 18px; padding-left: 4px; padding-right: 4px; }
+        }
+    </style>
+    <div class="guarantee-note">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+        </svg>
+        <p><strong>Garantia de 30 dias:</strong> se você não ficar satisfeito, pode pedir um reembolso por e-mail.</p>
+    </div>
+
+    <!-- ── FINAL CTA ── -->
+    <div class="final-cta">
+        <h2>Você quer descobrir<br>toda a <span class="accent">verdade?</span></h2>
+        <p>Desbloqueie agora todas as mensagens, as fotos, as localizações e os horários reais de conexão.</p>
+        <div style="text-align:center;margin:16px 0;">
+            <span style="text-decoration:line-through;color:#ef4444;font-size:14px;font-weight:600;">De: R$ 493</span>
+            <div style="font-size:15px;color:var(--text);font-weight:700;margin-top:2px;">por apenas <span style="color:#25D366;font-weight:900;font-size:24px;">R$ 137,90</span> <span style="display:inline-block;background:#DCF8C6;color:#128C7E;font-weight:800;font-size:12px;padding:2px 8px;border-radius:20px;vertical-align:middle;">-72 %</span></div>
+        </div>
+        <a href="https://pagsegurooficial.lovable.app" class="checkout-btn checkout-link" style="max-width:360px;margin:0 auto;text-decoration:none;display:block;text-align:center;">
+            QUERO DESCOBRIR A VERDADE AGORA
+        </a>
+        <p class="secure-text" style="margin-top:14px;">100% anônimo - Sem rastros - Acesso imediato</p>
+    </div>
+
+</div>
+
+<script>
+// ── Populate phone number, photo, and city ──
+(function () {
+    var urlParams = new URLSearchParams(window.location.search);
+    var phone = urlParams.get('phone') || localStorage.getItem('wa_phone') || '+0000';
+    if (phone !== '+0000') localStorage.setItem('wa_phone', phone);
+    var photo = localStorage.getItem('wa_photo') || '';
+
+    document.getElementById('display-phone').textContent = (phone && phone.charAt(0) !== '+') ? ('+55 (' + phone.replace(/\D/g,'').slice(2,4) + ') ' + phone.replace(/\D/g,'').slice(4,9) + '-' + phone.replace(/\D/g,'').slice(9,13)) : phone;
+    document.getElementById('badge-phone').textContent = fmtBr(phone);
+    function fmtBr(num){
+        var d=num.replace(/\D/g,'');
+        if (d.length===13 && d.indexOf('55')===0) return '+55 (' + d.slice(2,4) + ') ' + d.slice(4,9) + '-' + d.slice(9,13);
+        return num;
+    }
+    document.querySelectorAll('.phone-display').forEach(function(el) { el.textContent = fmtBr(phone); });
+
+    // Date
+    var now = new Date();
+    var dateStr = now.toLocaleDateString('pt-BR') + ' ' + now.toLocaleTimeString('pt-BR');
+    document.getElementById('report-date').textContent = 'Relatório gerado em: ' + dateStr;
+
+    // Avatar
+    var imgEl  = document.getElementById('cta-avatar-photo');
+    var iconEl = document.getElementById('cta-avatar-icon');
+    var chatAvatar1 = document.getElementById('chat-avatar-1');
+
+    function applyAvatar(src) {
+        if (!src) return;
+        imgEl.src = src;
+        imgEl.onload = function() {
+            iconEl.style.display = 'none';
+            imgEl.style.display = 'block';
+            // Apply photo to all dynamic avatars (chat topbar, audio bubbles, contact list)
+            var screenAvatar = document.getElementById('wa-screen-avatar');
+            if (screenAvatar) screenAvatar.innerHTML = '<img src="' + src + '" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">';
+            document.querySelectorAll('.wa-dynamic-avatar').forEach(function(el) {
+                el.innerHTML = '<img src="' + src + '" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">';
+            });
+        };
+    }
+
+    if (photo) {
+        applyAvatar(photo);
+    } else if (!localStorage.getItem('wa_photo_failed')) {
+        var digits = localStorage.getItem('wa_digits') || phone.replace(/\D/g,'');
+        if (digits) {
+            fetch('api-wa-pic.php?phone=' + encodeURIComponent(digits) + '&_=' + Date.now(), { cache: 'no-store' })
+                .then(function(r) { if (!r.ok) throw new Error('pic_' + r.status); return r.json(); })
+                .then(function(d) {
+                    var apiPhoto = (d && (d.photo || d.urlImage)) || '';
+                    if (apiPhoto) {
+                        localStorage.setItem('wa_photo', apiPhoto);
+                        applyAvatar(apiPhoto);
+                    }
+                })
+                .catch(function() {});
+        }
+    }
+
+    // Multi-API City via IP with timeout fallback
+    var defaultCity = 'sua região';
+    function applyCity(cityStr) {
+        if (!cityStr) return;
+        var uc = document.getElementById('user-city');
+        if(uc) uc.textContent = cityStr;
+        document.querySelectorAll('.city-display').forEach(function(el) { el.textContent = cityStr; });
+    }
+    
+    function applyMap(lat, lng) {
+        var mapArea = document.getElementById('map-area');
+        if (lat && lng && mapArea && !mapArea.dataset.loaded) {
+            mapArea.dataset.loaded = 'true';
+            var iframe = document.createElement('iframe');
+            iframe.src = 'https://maps.google.com/maps?q=' + lat + ',' + lng + '&z=14&output=embed';
+            iframe.style.cssText = 'width:100%;height:100%;border:none;position:absolute;top:0;left:0;filter:blur(3px);';
+            mapArea.insertBefore(iframe, mapArea.firstChild);
+            var ph = mapArea.querySelector('div');
+            if(ph) ph.style.display = 'none';
+        }
+    }
+
+    var apis = [
+        { url: 'geo.php', parse: function(r) { return { city: r.city, lat: r.lat, lng: r.lng, ok: !!r.city && r.ok !== false }; } },
+        { url: 'https://ipwho.is/', parse: function(r) { return { city: r.city, lat: r.latitude, lng: r.longitude, ok: r.success && r.city }; } },
+        { url: 'https://freeipapi.com/api/json', parse: function(r) { return { city: r.cityName, lat: r.latitude, lng: r.longitude, ok: !!r.cityName }; } },
+        { url: 'https://ipapi.co/json/', parse: function(r) { return { city: r.city, lat: r.latitude, lng: r.longitude, ok: !r.error }; } }
+    ];
+
+    function fetchWithTimeout(url, timeoutMs) {
+        return Promise.race([
+            fetch(url, { cache: 'no-store' }).then(function(res) {
+                if (!res.ok) throw new Error('http_' + res.status);
+                return res.json();
+            }),
+            new Promise(function(_, reject) { setTimeout(function() { reject(new Error('timeout')); }, timeoutMs); })
+        ]);
+    }
+
+    var finished = false;
+    apis.forEach(function(api) {
+        fetchWithTimeout(api.url, 4000)
+            .then(function(data) {
+                var res = api.parse(data || {});
+                if (res.ok && !finished) {
+                    finished = true;
+                    applyCity(res.city || defaultCity);
+                    applyMap(res.lat, res.lng);
+                }
+            })
+            .catch(function(){});
+    });
+
+    setTimeout(function() {
+        if(!finished) applyCity(defaultCity);
+    }, 4500);
+})();
+
+// ── Countdown timer (reinicia a cada visita) ──
+(function () {
+    var el = document.getElementById('countdown');
+    var duration = 6 * 60;
+    var start = Date.now();
+    function tick() {
+        var elapsed = Math.floor((Date.now() - start) / 1000);
+        var remaining = Math.max(0, duration - elapsed);
+        var m = Math.floor(remaining / 60).toString().padStart(2, '0');
+        var s = (remaining % 60).toString().padStart(2, '0');
+        el.textContent = m + ':' + s;
+        if (remaining > 0) setTimeout(tick, 1000);
+    }
+    tick();
+})();
+</script>
+
+<script>
+// ── Checkout redirect ──
+(function() {
+    document.querySelectorAll('.checkout-link').forEach(function(btn) {
+        btn.addEventListener('click', function(e) {
+            e.preventDefault();
+
+            setTimeout(function() {
+                window.location.href = window.ZapTracking
+                    ? ZapTracking.buildUrl(btn.getAttribute('href'))
+                    : btn.href;
+            }, 50);
+        });
+    });
+})();
+
+// ── Back redirect ──
+(function() {
+    history.pushState(null, '', location.href);
+    window.addEventListener('popstate', function() {
+        if (window.ZapTracking) ZapTracking.navigate('backredirect-27.html', null, true);
+        else window.location.replace('backredirect-27.html');
+    });
+})();
+</script>
+
+</body>
+</html>

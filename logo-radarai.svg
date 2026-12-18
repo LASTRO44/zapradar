@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" width="640" height="180">
+  <defs>
+    <linearGradient id="raIcon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="raRadar" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#BFDBFE"/>
+    </linearGradient>
+    <linearGradient id="raWordAI" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <filter id="raGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Icon square -->
+  <g transform="translate(20,20)">
+    <rect x="0" y="0" width="140" height="140" rx="34" ry="34" fill="url(#raIcon)"/>
+    <rect x="4" y="4" width="132" height="132" rx="30" ry="30" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="1.5"/>
+
+    <!-- Radar sweep arcs -->
+    <g transform="translate(70,70)" opacity="0.9" filter="url(#raGlow)">
+      <path d="M -42 0 A 42 42 0 0 1 0 -42" fill="none" stroke="url(#raRadar)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M -30 0 A 30 30 0 0 1 0 -30" fill="none" stroke="url(#raRadar)" stroke-width="3.5" stroke-linecap="round" opacity="0.75"/>
+      <path d="M -18 0 A 18 18 0 0 1 0 -18" fill="none" stroke="url(#raRadar)" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+    </g>
+
+    <!-- Radar needle / pulse point -->
+    <g transform="translate(70,70)">
+      <line x1="0" y1="0" x2="42" y2="-42" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="42" cy="-42" r="8" fill="#ffffff"/>
+      <circle cx="42" cy="-42" r="4.5" fill="#3B82F6"/>
+      <circle cx="0" cy="0" r="5" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(190,120)" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="900" font-size="76" letter-spacing="-2">
+    <text x="0" y="0" fill="#0B1220">Radar</text>
+    <text x="178" y="0" fill="url(#raWordAI)">AI</text>
+  </g>
+</svg>
